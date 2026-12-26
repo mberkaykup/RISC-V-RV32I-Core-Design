@@ -1,0 +1,8 @@
+build/
+vivado/
+fpga/mem/
+*.vcd
+*.jou
+*.log
+*.str
+.Xil/
